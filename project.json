@@ -171,7 +171,8 @@
 				"order" : 129,
 				"text" : "Character folder (empty = included set; PNG renders, file name = character name)",
 				"type" : "directory",
-				"value" : ""
+				"value" : "C:\\Users\\reedg\\Characters"
+
 			},
 			"charinterval" : 
 			{
